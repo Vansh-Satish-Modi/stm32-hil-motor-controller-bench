@@ -1,0 +1,35 @@
+# STM32CubeIDE
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+.metadata/
+.settings/
+Thumbs.db
+
+# Build artifacts
+build/
+cmake-build-*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# MATLAB/Simulink
+*.slxc
+*.autosave
+slprj/
+
+# OS/editor junk
+.DS_Store
+*.swp
+.vscode/
+.idea/
