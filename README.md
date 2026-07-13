@@ -1,12 +1,12 @@
-# STM32 HIL Motor Controller Bench
+ STM32 HIL Motor Controller Bench
 
 A hardware-in-the-loop bench for BLDC motor control, built on an STM32 NUCLEO-F446RE. This project takes a BLDC motor from open-loop spin to closed-loop Field-Oriented Control (FOC), with CAN bus telemetry and Python-based data logging — built as a hands-on deep dive into embedded systems and motor control, the core skill areas I identified as gaps for automotive powertrain/e-axle engineering roles.
 
 > **Status: Work in progress.** This repo is being built and documented in real time across an 8-week plan. See [Project Status](#project-status) below for exactly what's done vs. planned. I'm keeping this honest rather than backfilling — the commit history is the actual timeline.
 
-## Why this project
+ Why this project
 
-I'm a second-year Electronics and Instrumentation Engineering student aiming for EV powertrain/e-axle/controls roles. My background is strong in mechanical systems and CAD (via [MotoManipal](#), our Formula Student-style team, where I lead Manufacturing & Transmission), but I wanted to build real depth in the embedded/controls side — sensor interfacing, closed-loop control, and vehicle networking (CAN) — rather than just knowing it in theory. This bench is that project.
+I'm a second-year Electronics and Instrumentation Engineering student aiming for EV powertrain/e-axle/controls roles. My background is strong in mechanical systems and CAD (via [MotoManipal](#), our Motorbike racing team, where I lead Manufacturing & Transmission), but I wanted to build real depth in the embedded/controls side — sensor interfacing, closed-loop control, and vehicle networking (CAN) — rather than just knowing it in theory. This bench is that project.
 
 ## Hardware
 
